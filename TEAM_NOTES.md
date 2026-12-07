@@ -1,4 +1,4 @@
 # Census Team Collaboration Notes
 
 ## Sorting & Complexity Log
-Status: Waiting for Census sorting implementation.
+Status: Teammate added complexity notes (O(n log n) Timsort via Collections.sort).
