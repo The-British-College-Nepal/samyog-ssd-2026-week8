@@ -3,10 +3,10 @@
 **The British College (Leeds Beckett University) · Sudan Pudasaini**
 
 ```
-Progress: [██████████████████] Step 3 of 3 (Issue #3 Active)
+Progress: [████████████████████] 100% Completed! 🏆
 ```
 
 ---
 
-## 🎉 Issue #2 Closed! Final: Issue #3 (`Driver` Verification)
-Sync `main` and read **Task 3** in the **[Issues](../../issues)** tab!
+# 🎓 Congratulations! Week 8 Complete!
+You have mastered **`Comparator` sorting**, **anonymous inner classes vs. lambdas**, and **resolving Git merge conflicts**!
