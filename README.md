@@ -3,10 +3,10 @@
 **The British College (Leeds Beckett University) · Sudan Pudasaini**
 
 ```
-Progress: [████████████░░░░░░] Step 2 of 3 (Issue #2 Active)
+Progress: [██████████████████] Step 3 of 3 (Issue #3 Active)
 ```
 
 ---
 
-## 🎉 Issue #1 Closed! Next: Issue #2 (`Comparator` Sorting + Merge Conflict!)
-Sync `main` (`git checkout main && git pull origin main`) and read **Task 2** in the **[Issues](../../issues)** tab for step-by-step instructions on triggering and resolving your merge conflict!
+## 🎉 Issue #2 Closed! Final: Issue #3 (`Driver` Verification)
+Sync `main` and read **Task 3** in the **[Issues](../../issues)** tab!
